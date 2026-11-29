@@ -1,0 +1,148 @@
+/* =========================================================
+   COUCHE v0.3 : fond uni ou dégradé (au choix de l’ado),
+   look plus « jeu vidéo » et nouveaux écrans.
+   ========================================================= */
+:root{--g1:#2B1A6E;--g2:#7B2FF7;--glow:0 6px 0 color-mix(in srgb,var(--p) 55%,#000)}
+
+/* ---------- Fond personnalisable (style, intensité, déco, couleur) ---------- */
+html[data-bg] .device-screen{background:var(--phone-solid)}
+html[data-bg] .statusbar{background:var(--phone-solid)}
+html[data-bg] .phone,html[data-bg] .overlay:not(.pro){background:var(--phone-bg)}
+html[data-bg] .phone.calm{background:linear-gradient(165deg,#EEF0FF,#E2F4F6)}
+html[data-dark="1"] .phone.calm{background:linear-gradient(165deg,#3B3A7A,#9B8CE8)}
+html[data-dark="1"] .statusbar{color:#fff}
+html[data-dark="1"] .on-grad,html[data-dark="1"] p.on-grad,html[data-dark="1"] .on-grad .small,
+html[data-dark="1"] .node-label,html[data-dark="1"] .node-label small,html[data-dark="1"] .hello .who{color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.35)}
+html[data-dark="1"] .trail{stroke:rgba(255,255,255,.5)}
+html[data-dark="1"] .trail-done{stroke:#fff}
+html[data-dark="1"] .deco{opacity:.9;font-size:28px!important}
+html[data-dark="1"] .home-ind{background:#fff}
+html[data-dark="1"] .xp .lvl{background:#fff;color:var(--p)}
+html[data-dark="1"] .dots i{background:rgba(255,255,255,.45)}
+html[data-dark="1"] .dots i.on{background:#fff}
+html[data-dark="1"] .linkbtn.on-grad{color:#fff}
+html[data-dark="0"] .deco{opacity:.45;font-size:26px!important}
+html[data-deco="0"] .deco{display:none!important}
+html[data-deco="2"] .deco{font-size:32px!important}
+.bg-deco{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.bg-deco span{position:absolute;font-size:26px;opacity:.35;animation:floaty 7s ease-in-out infinite}
+html[data-dark="1"] .bg-deco span{opacity:.7}
+.phone>.screen{position:relative;z-index:1}
+.bg-panel h3{margin:12px 0 6px}
+.bg-preview{position:relative;height:96px;border-radius:16px;background:var(--phone-bg);border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;gap:16px;overflow:hidden}
+.pv-node{width:50px;height:50px;border-radius:50%;background:var(--a);border:2.5px solid var(--p);display:grid;place-items:center;font-size:24px;box-shadow:0 4px 0 color-mix(in srgb,var(--p) 55%,#fff)}
+.pv-btn{background:var(--p);color:#fff;font-weight:800;border-radius:12px;padding:8px 14px;font-size:13px;box-shadow:0 3px 0 color-mix(in srgb,var(--p) 65%,#000)}
+.pv-deco{position:absolute;left:10px;top:8px;font-size:22px}
+.audio-note{display:flex;gap:10px;align-items:flex-start;margin-top:12px}
+.audio-note span{font-size:24px}
+#psList .parent-card p{font-size:16px;line-height:1.45}
+
+/* ---------- Barre de navigation à 5 onglets ---------- */
+.nav.nav5{grid-template-columns:repeat(5,1fr)}
+.nav button[data-tab=commu]{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='9' cy='8' r='3.2'/%3E%3Cpath d='M3 19c.8-3.2 3.2-5 6-5s5.2 1.8 6 5'/%3E%3Ccircle cx='17' cy='9' r='2.6'/%3E%3Cpath d='M16.5 14c2.3.2 4 1.7 4.6 4.3'/%3E%3C/svg%3E")}
+
+/* ---------- XP et niveau de joueur ---------- */
+.xp{display:flex;align-items:center;gap:6px;margin-top:4px}
+.xp .lvl{font-size:11px;font-weight:900;background:var(--p);color:#fff;border-radius:8px;padding:1px 7px;white-space:nowrap}
+.xpb{flex:1;min-width:70px;height:8px;border-radius:5px;background:color-mix(in srgb,var(--p) 18%,#fff);overflow:hidden}
+.xpb i{display:block;height:100%;background:linear-gradient(90deg,var(--p),#FFC93C);border-radius:5px}
+.xp-gain{display:inline-block;margin-top:6px;background:#FFC93C;color:#5A3D00;font-weight:900;border-radius:999px;padding:4px 14px;animation:pop .4s}
+
+/* ---------- Carte « Pour mes parents » mise en avant ---------- */
+.parent-hero{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:linear-gradient(120deg,#FFF4D6,#FFE1EC);border:1.5px solid #F6D58C;border-radius:20px;padding:12px 14px;margin-bottom:12px;box-shadow:var(--press);color:#3B2A12}
+.parent-hero .ph-ico{font-size:28px;width:46px;height:46px;border-radius:14px;background:#fff;display:grid;place-items:center;flex-shrink:0}
+.parent-hero .ph-txt{flex:1}
+.parent-hero strong{display:block;font-family:var(--serif);font-size:17px}
+.parent-hero .small{color:#7A5A2A!important}
+.ph-badge{background:#FF4F8B;color:#fff;font-weight:900;border-radius:999px;min-width:26px;height:26px;display:grid;place-items:center;padding:0 7px;animation:pop .4s}
+.ph-go{font-size:26px;color:var(--ink-3)}
+
+/* ---------- Carte du parcours ---------- */
+.node.extra{border-style:dashed!important;border-color:var(--p)!important;background:var(--surface)}
+.ov-foot.row{gap:10px}
+.btn.back{width:56px;flex-shrink:0;padding:14px 0}
+
+/* ---------- Segments, langues, liens ---------- */
+.seg{display:flex;gap:4px;background:var(--surface-2);border:1.5px solid var(--line);border-radius:14px;padding:4px;flex-wrap:wrap}
+.seg button{flex:1;padding:8px 6px;border-radius:10px;font-weight:800;font-size:13.5px;color:var(--ink-2);min-width:max-content}
+.seg button.on{background:var(--p);color:#fff;box-shadow:0 2px 0 color-mix(in srgb,var(--p) 60%,#000)}
+.lang-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.lang{padding:9px 10px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);font-weight:800;font-size:14px;text-align:left}
+.lang.sel{border-color:var(--p);background:var(--a);color:var(--p)}
+.lang.busy{opacity:.5}
+.linkbtn{background:none;border:0;color:var(--p);font-weight:800;text-decoration:underline;padding:0;font-size:inherit}
+.opt.locked{opacity:.55}
+
+/* ---------- Diapos : images du cahier et vidéos du CHU ---------- */
+.cahier{margin:0 0 12px;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:10px;text-align:center}
+.cahier img{max-width:100%;max-height:210px;border-radius:8px}
+.cahier figcaption{font-size:11.5px;color:var(--ink-2);margin-top:6px;line-height:1.3}
+.vidcard{display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--ink);background:linear-gradient(120deg,var(--a),#fff);border:1.5px solid var(--line);border-radius:16px;padding:12px;margin:0 0 12px;box-shadow:var(--press)}
+.vidcard .vc-play{width:52px;height:52px;border-radius:14px;background:#E4002B;color:#fff;display:grid;place-items:center;font-size:20px;flex-shrink:0;box-shadow:0 3px 0 #9E001E}
+.vidcard b{display:block;font-size:15px;line-height:1.2}
+.vidcard .small{display:block;color:var(--ink-2)}
+.vidcard .tiny{display:block;color:var(--p);font-weight:800;margin-top:2px}
+
+/* ---------- Boss ---------- */
+.boss{display:flex;align-items:center;gap:12px;background:linear-gradient(120deg,#2B2140,#4A2A6A);color:#fff;border-radius:18px;padding:10px 12px;margin-bottom:10px}
+.boss b{font-family:var(--serif);font-size:16px}
+.boss-face{font-size:38px;width:54px;height:54px;border-radius:14px;background:rgba(255,255,255,.12);display:grid;place-items:center}
+.boss-face.hit{animation:hit .4s}
+@keyframes hit{25%{transform:translateX(-6px) rotate(-8deg);filter:brightness(2)}75%{transform:translateX(6px) rotate(8deg)}}
+.hp{height:10px;border-radius:6px;background:rgba(255,255,255,.2);overflow:hidden;margin-top:5px}
+.hp i{display:block;height:100%;background:linear-gradient(90deg,#FF4D5E,#FF9F1C);transition:width .4s}
+.hearts{font-size:15px;letter-spacing:-2px}
+.quiz-opt[disabled]{pointer-events:none}
+
+/* ---------- Pictos, émotions, scénarios, autonomie ---------- */
+.picto-grid,.emo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.emo-grid{grid-template-columns:repeat(4,1fr)}
+.picto,.emo{background:var(--surface);border:1.5px solid var(--line);box-shadow:var(--press);border-radius:16px;padding:10px 4px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;font-weight:800;line-height:1.15;text-align:center}
+.picto span,.emo span{font-size:30px}
+.emo.sel{background:var(--a);border-color:var(--p)}
+.picto.good{background:var(--vert-bg);border-color:var(--vert)}.picto.bad{background:var(--rouge-bg);border-color:var(--rouge)}
+.scen{display:flex;gap:10px;align-items:flex-end;margin:10px 0 4px}
+.scen-npc{flex-shrink:0;border-radius:50%;overflow:hidden;border:2px solid var(--line)}
+.scen-bubble{position:relative;background:var(--a);border-radius:18px 18px 18px 4px;padding:12px 14px;font-weight:700;font-size:15.5px;line-height:1.4}
+.scen-em{font-size:24px;margin-right:6px;vertical-align:-3px}
+.auto-row{padding:10px 0;border-bottom:1.5px solid var(--line)}
+.auto-row p{font-weight:800;font-size:14.5px;margin-bottom:6px}
+.auto-row .seg button{font-size:12.5px}
+
+/* ---------- Communauté (messagerie interne) ---------- */
+.commu-me b{font-family:var(--serif);font-size:17px}
+.chans{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px}
+.chans::-webkit-scrollbar{height:0}
+.chans button{flex-shrink:0;padding:7px 12px;border-radius:12px;background:var(--surface);border:1.5px solid var(--line);font-weight:800;font-size:13px;color:var(--ink-2)}
+.chans button.on{background:var(--p);color:#fff;border-color:var(--p)}
+.chat{background:var(--surface);border:1.5px solid var(--line);border-radius:20px;padding:10px;max-height:330px;overflow-y:auto;display:flex;flex-direction:column;gap:10px}
+.msg{display:flex;gap:8px;align-items:flex-start}
+.msg svg{flex-shrink:0;border-radius:50%}
+.msg .bub{background:var(--surface-2);border-radius:4px 16px 16px 16px;padding:8px 11px;max-width:82%}
+.msg.me{flex-direction:row-reverse}
+.msg.me .bub{background:var(--a);border-radius:16px 4px 16px 16px}
+.msg .who{font-weight:900;font-size:13px}
+.msg .who small{color:var(--ink-3);font-weight:600;font-size:11px;margin-left:6px}
+.msg p{font-size:14.5px;font-weight:600;line-height:1.35}
+.reacts{display:flex;gap:6px;margin-top:4px}
+.reacts button{font-size:12px;padding:2px 8px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-weight:800}
+.composer{display:flex;gap:8px;margin-top:10px}
+.composer .btn{width:54px;padding:0}
+details.panel summary{cursor:pointer;list-style:none}
+details.panel summary::-webkit-details-marker{display:none}
+
+/* ---------- Moi ---------- */
+.badges{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.badge-i{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;opacity:.45}
+.badge-i.on{opacity:1}
+.badge-i span{font-size:26px;width:52px;height:52px;border-radius:16px;background:var(--surface-2);display:grid;place-items:center;border:1.5px solid var(--line)}
+.badge-i.on span{background:var(--a);border-color:var(--p);box-shadow:var(--press)}
+.badge-i small{font-size:10.5px;font-weight:800;line-height:1.1}
+.annual{display:flex;align-items:center;gap:12px;width:100%;text-align:left}
+.annual .em{font-size:30px}
+.right-card{background:var(--surface-2);border:1.5px solid var(--line);border-radius:16px;padding:10px 12px;margin-top:8px}
+.right-card b{display:block;margin-bottom:2px}
+.icard{background:var(--surface)}
+select.field{appearance:auto}
+label.small{display:block;margin-top:8px;font-weight:800}
+[dir="rtl"] .node-label,[dir="rtl"] .palier-tag{direction:rtl}
