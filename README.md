@@ -6,8 +6,6 @@ Cap'Santé est une application mobile de jeux éducatifs pour les patients de 12
 
 > Projet réalisé par l'équipe D dans le cadre du cours *Entrepreneuriat technologique (IND8137A)*, avec 7 étudiants de Polytechnique Montréal et 4 étudiants de HEC Montréal, en collaboration avec des infirmières du CHU Sainte-Justine.
 
----
-
 ## Le problème
 
 À l'hôpital, l'information médicale est surtout donnée à l'oral, en quelques minutes, souvent dans un moment de stress. Une fois à la maison, le jeune en a oublié une bonne partie : jusqu'à 80 % de l'information médicale donnée à l'oral est oubliée presque aussitôt (Kessels, 2003).
