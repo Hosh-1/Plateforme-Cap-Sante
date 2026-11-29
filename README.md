@@ -38,7 +38,7 @@ Les captures ci-dessous viennent du prototype (v0.4). L'exemple suit Léa, 15 an
 
 ### 1. Choisir son parcours
 
-<p align="center"><img src="image/image-1.png" width="280" alt="Écran d'accueil : choix du parcours"></p>
+<p align="center"><img src="images/image-1.png" width="280" alt="Écran d'accueil : choix du parcours"></p>
 
 Au premier lancement, l'ado configure l'application en cinq étapes : sa langue, son prénom, son âge et ses pronoms (facultatifs), son personnage (humain, animal ou mascotte), son univers visuel (espace, sport, mode, musique, jeux vidéo, etc.) et enfin son parcours de soins.
 
@@ -55,9 +55,9 @@ L'âge choisi adapte le contenu : les 12 à 14 ans reçoivent l'essentiel, expli
 ### 2. Le parcours en niveaux (onglet Parcours)
 
 <p align="center">
-  <img src="image/image-2.png" width="260" alt="Carte du parcours avant le défi du jour">
+  <img src="images/image-2.png" width="260" alt="Carte du parcours avant le défi du jour">
   &nbsp;&nbsp;
-  <img src="image/image-3.png" width="260" alt="Carte du parcours après le défi du jour réussi">
+  <img src="images/image-3.png" width="260" alt="Carte du parcours après le défi du jour réussi">
 </p>
 
 C'est l'écran principal. On y retrouve :
@@ -80,7 +80,7 @@ Chaque niveau suit la même structure :
 
 ### 3. Le jour du rendez-vous (onglet Jour J)
 
-<p align="center"><img src="image/image-4.png" width="280" alt="Écran Jour J avec la respiration guidée"></p>
+<p align="center"><img src="images/image-4.png" width="280" alt="Écran Jour J avec la respiration guidée"></p>
 
 L'onglet **Jour J** est pensé pour la salle d'attente, avec un **mode calme** aux couleurs plus douces. Il contient :
 
@@ -90,7 +90,7 @@ L'onglet **Jour J** est pensé pour la salle d'attente, avec un **mode calme** a
 
 ### 4. Préparer ses questions (onglet Questions)
 
-<p align="center"><img src="image/image-5.png" width="280" alt="Liste de questions de l'ado"></p>
+<p align="center"><img src="images/image-5.png" width="280" alt="Liste de questions de l'ado"></p>
 
 Beaucoup d'ados n'osent pas poser leurs questions ou les oublient une fois devant le médecin. Ici, l'ado note tout ce qu'il ne comprend pas ou ce qui l'inquiète, à tout moment (un bouton « + Question » est aussi présent pendant chaque niveau). Par exemple :
 
@@ -102,7 +102,7 @@ La liste revient automatiquement le jour du rendez-vous, et l'ado coche les ques
 
 ### 5. Son profil et ce qu'il partage (onglet Moi)
 
-<p align="center"><img src="image/image-6.png" width="280" alt="Profil de Léa et réglages de partage"></p>
+<p align="center"><img src="images/image-6.png" width="280" alt="Profil de Léa et réglages de partage"></p>
 
 L'onglet **Moi** regroupe :
 
@@ -135,14 +135,6 @@ L'onglet **Moi** regroupe :
 - Les données restent dans le navigateur (stockage local) ; aucune donnée n'est envoyée.
 - Des **outils de démonstration** (onglet Moi) permettent d'avancer d'un jour, de débloquer tous les niveaux, d'ajouter de l'XP, de changer de parcours ou de tout réinitialiser.
 - Le contenu médical du parcours de greffe vient des cahiers du CHU Sainte-Justine. Le contenu des parcours de diabète et d'asthme est un exemple, **à valider avec les équipes soignantes**.
-
-## Prochaines étapes
-
-| Échéance | Étape |
-|---|---|
-| Hiver 2027 | Prototype testé auprès d'infirmières et d'anciens patients |
-| Été 2027 | Projet pilote gratuit au CHU Sainte-Justine avec 20 à 30 patients |
-| Fin 2027 | Lancement sur Android et iOS, et certifications |
 
 ## Remerciements
 
